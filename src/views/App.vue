@@ -46,7 +46,7 @@ const addNewUser = (): void => {
       <template #title>
         <div class="card__title">
           <div>
-            Simple Card
+            Учетные записи
           </div>
           <Button @click="addNewUser" icon="pi pi-plus" severity="secondary" aria-label="Bookmark"/>
         </div>
